@@ -1,0 +1,8 @@
+LIFNR,SupplierName,Country,VATNumber,IBAN,PaymentBlock,Email
+100101,AeroMetal Forge SAS,FR,FR40512345678,FR17 1043 3218 1960 0133 8908 386,,billing@aerometal.example
+100102,Volt Composants SARL,FR,FR71498765432,FR29 3794 0265 4235 1161 5594 078,,billing@volt.example
+100103,Précision Câblage SA,FR,FR23402233445,FR17 1618 4959 3103 4131 6475 255,,billing@precision.example
+100104,Sud Usinage Aéro,FR,FR88533112244,FR02 3419 2832 7648 3503 0564 139,,billing@sud.example
+100105,Technis Services Industriels,FR,FR15441987654,FR97 5376 7242 3884 9696 5328 710,,billing@technis.example
+100106,Nordic Fasteners AB,SE,SE556677889901,SE25 1226 9166 9784 8018 4514,,billing@nordic.example
+100107,Rivet & Fix Industries,FR,FR64521000999,FR40 6270 4828 1489 3252 8809 570,X,billing@rivet.example

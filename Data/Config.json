@@ -1,0 +1,24 @@
+{
+  "Settings": {
+    "logF_BusinessProcessName": "Helixa_SmartAP",
+    "OrchestratorQueueName": "Helixa_Invoices",
+    "OrchestratorQueueFolder": "",
+    "PriceToleranceAssetName": "Helixa_PriceTolerance",
+    "AlertSignatureName": "Imen Farhat",
+    "AlertSignatureTitle": "Finance Digital Cell - Accounts Payable"
+  },
+  "Constants": {
+    "MaxRetryNumber": 0,
+    "MaxConsecutiveSystemExceptions": 3,
+    "ExScreenshotsFolderPath": "Exceptions_Screenshots",
+    "LogMessage_GetTransactionData": "Processing Transaction Number: ",
+    "LogMessage_GetTransactionDataError": "Error getting transaction data for Transaction Number: ",
+    "LogMessage_Success": "Transaction Successful.",
+    "LogMessage_BusinessRuleException": "Business rule exception.",
+    "LogMessage_ApplicationException": "System exception.",
+    "ExceptionMessage_ConsecutiveErrors": "The maximum number of consecutive system exceptions was reached. ",
+    "RetryNumberGetTransactionItem": 2,
+    "RetryNumberSetTransactionStatus": 2,
+    "ShouldMarkJobAsFaulted": false
+  }
+}

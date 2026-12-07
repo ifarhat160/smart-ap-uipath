@@ -1,0 +1,6 @@
+{
+  "Name": "Helixa",
+  "ProjectType": "Process",
+  "Description": "Automated control of supplier invoices with UiPath, Python and generative AI",
+  "MainFile": "Main.xaml"
+}

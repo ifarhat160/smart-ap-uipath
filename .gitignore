@@ -1,0 +1,33 @@
+# UiPath local files
+.local/
+.objects/
+.tmh/
+
+# Python
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+# Secrets (API keys)
+.env
+
+# Robot outputs (regenerated at each run)
+Output/
+################################################################################
+# Added by UiPath Studio
+# Prevent caching and local artifacts from being committed
+################################################################################
+.local
+################################################################################
+# End of UiPath Studio common ignores
+################################################################################
+
+.vexp/
+.vscode/
+extraction_cache/
+
+# Runtime files (never commit)
+Exceptions_Screenshots/*
+!Exceptions_Screenshots/placeholder.txt
+Invoices/Dispatched/
+Invoices/*.pdf

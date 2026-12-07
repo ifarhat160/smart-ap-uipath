@@ -1,0 +1,16 @@
+TestNo,FileName,InvoiceNumber,Supplier,ExpectedOutcome,ExpectedReason
+1,Facture_AMF-2026-0412.pdf,AMF-2026-0412,AeroMetal Forge SAS,Approved,
+2,Facture_VC-26-1187.pdf,VC/26/1187,Volt Composants SARL,Approved,
+3,Facture_PC-11-2026-058.pdf,PC-11-2026-058,Précision Câblage SA,Approved,
+4,Facture_SUA-26-0931.pdf,SUA-26-0931,Sud Usinage Aéro,Approved,
+5,Facture_TSI-2026-2210.pdf,TSI-2026-2210,Technis Services Industriels,Approved,
+6,Facture_AMF-2026-0437.pdf,AMF-2026-0437,AeroMetal Forge SAS,Approved,
+7,Invoice_NF-INV-55821.pdf,NF-INV-55821,Nordic Fasteners AB,Approved,EU reverse charge (VAT 0%)
+8,Facture_VC-26-1203.pdf,VC/26/1203,Volt Composants SARL,Approved,Partial delivery: 20 of 30 received and invoiced
+9,Facture_VC-26-1187_rappel.pdf,VC/26/1187,Volt Composants SARL,Blocked,Control 1: duplicate of invoice VC/26/1187
+10,Facture_PC-11-2026-071.pdf,PC-11-2026-071,Précision Câblage SA,Blocked,Control 3: IBAN differs from supplier master (possible fraud)
+11,Facture_SUA-26-0958.pdf,SUA-26-0958,Sud Usinage Aéro,Exception,Control 5: unit price 117.60 vs PO 112.00 (+5%)
+12,Facture_AMF-2026-0451.pdf,AMF-2026-0451,AeroMetal Forge SAS,Exception,Control 6: 50 invoiced vs 40 received
+13,Facture_TSI-2026-2275.pdf,TSI-2026-2275,Technis Services Industriels,Exception,Control 7: VAT 1850.00 instead of 1580.00
+14,Facture_VC-26-1219.pdf,VC/26/1219,Volt Composants SARL,Exception,Control 4: PO 4500001099 does not exist
+15,Facture_RFI-2026-077.pdf,RFI-2026-077,Rivet & Fix Industries,Exception,Control 2: supplier 100107 is blocked for payment
